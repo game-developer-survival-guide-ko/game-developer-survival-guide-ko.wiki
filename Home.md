@@ -1,4 +1,4 @@
-Welcome to the game-developer-survival-guide-ko wiki!
+게임 회사에서 살아남기 가이드!
 
 게임 개발자로 살아남는 법을 서로 공유해봅시다~~
 
